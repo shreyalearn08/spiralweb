@@ -1,0 +1,137 @@
+<!doctype html>
+<html>
+  <head>
+    <title>My Style Laboratory</title>
+    <style>
+      body {
+        min-height: 100%;
+      }
+
+      body {
+        background-image: url("bgimg1.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+
+        font-family: cursive;
+        margin: 0;
+      }
+      .container{
+        width: 100%; /*cover full page*/
+        min-height:100vh;
+        display :grid;
+        grid-template:100px 1fr;
+
+      }
+      header{
+        height:100px;
+        font-family: cursive,impact;
+        text-align: center;
+
+      }
+      .content{
+        display:grid;
+        grid-template-columns:1fr 1fr 1fr 1fr;
+        gap:10px;
+      }
+      .box{
+         font-size:1.1rem;
+        padding :10px;
+        height:250px;
+        width: 250px;
+          background-color: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(5px);
+    
+
+      }
+      .box1 img {
+    width: 250px;
+    height: 200px;
+}
+      .box2 img {
+    width: 250px;
+    height: 200px;
+}
+      .box3 img {
+    width: 250px;
+    height: 200px;
+}
+      .box4 img {
+    width: 250px;
+    height: 200px;
+}
+
+      .box1 {
+        
+    background: Thistle;
+}
+
+.box2 {
+    background-color:#ffff8f;
+}
+
+.box3 {
+    background: #f2d2bd;
+}
+.box4 {
+    background:  #b6d0e2;
+}
+.footer {
+    display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:30px;
+}
+
+   /*  
+      a {
+        color: Tomato;
+      }
+      a:hover {
+        background-color: LightSalmon;
+      }*/
+    </style>
+  </head>
+  <body>
+    <div class="container">
+
+    <header>
+        <h1>Well Hi there</h1>
+        <p>Its a digital diary for me by me</p>
+    </header>
+
+    <section class="content">
+        <div class="box box1">
+            Songs i love:<br>
+            <a href="songs.html"  width="30" height="20">
+    <img src="song cover.jpg" alt="About Us">
+
+</a>
+
+        </div>
+
+        <div class="box box2">
+            Topics that facinates me:
+                       <a href="topic.html"  width="30" height="20">
+    <img src="topic colver.jpg" alt="About Us">
+
+</a>
+        </div>
+
+        <div class="box box3">
+            Quotes that keeps me going:
+                       <a href="quotes.html"  width="30" height="20">
+    <img src="quotes cover.jpg" alt="About Us">
+
+</a>
+        </div>
+        <div class="box box4">
+          My zings:
+                     <a href="zing.html"  width="30" height="20">
+    <img src="zing cover.jpg" alt="About Us">
+
+</a>
+        </div>
+   
+  </body>
+</html>
